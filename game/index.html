@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEWORKS — Build It, Break It</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">🧱 TUMBLEWORKS <span>build it · break it</span></div>
+    <div class="challenges">
+      <button data-challenge="sandbox" class="active">🏖️ Free Build</button>
+      <button data-challenge="bridge">🌉 Bridge the Gap</button>
+      <button data-challenge="knockdown">⭐ Knockdown</button>
+    </div>
+    <div id="scoreboard">
+      <span>⭐ <b id="score">0</b> pts</span>
+      <span>🎯 <b id="knocked">0/6</b></span>
+      <span>💰 <b id="budget">300</b></span>
+      <span id="stars">☆☆☆</span>
+    </div>
+  </header>
+
+  <div id="toolbar" role="toolbar" aria-label="Build tools"></div>
+
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="banner"></div>
+    <div id="controls">
+      <button id="btn-play">⏸ Pause</button>
+      <button id="btn-cart">🚗 Test Cart</button>
+      <button id="btn-clear">🗑 Clear</button>
+      <label>Gravity <input id="gravity" type="range" min="300" max="1600" value="900" step="50"></label>
+      <label>Wind <input id="wind" type="range" min="-300" max="300" value="0" step="20"></label>
+      <span id="hint">Drag beams · click to spawn · 1–8 tools · Space pause</span>
+    </div>
+  </div>
+
+  <footer id="howto">
+    <b>How to play:</b> Pick a part from the toolbar, drag beams between points (they snap to the grid),
+    click to drop balls, crates and wheels. <b>Bridge the Gap:</b> span the canyon under budget, then Test Cart — if the
+    cart crosses you score 500. <b>Knockdown:</b> topple all 6 star targets. <b>Free Build:</b> stack a tower, plant a bomb,
+    watch it tumble. Beams snap when overloaded — triangulate! Keys: <b>1–8</b> tools, <b>Space</b> pause, <b>T</b> test cart, <b>C</b> clear.
+  </footer>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
